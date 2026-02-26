@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MirrorText - Flip Your Text</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🪞 MirrorText</h1>
+            <p class="tagline">Flip, reverse, and mirror your text instantly!</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <label for="input-text">Enter your text:</label>
+                <textarea id="input-text" placeholder="Type something here..." rows="4"></textarea>
+            </div>
+
+            <div class="controls">
+                <button id="flip-btn" class="btn btn-primary">
+                    <span>↔️ Flip Horizontally</span>
+                </button>
+                <button id="reverse-btn" class="btn btn-secondary">
+                    <span>🔀 Reverse Text</span>
+                </button>
+            </div>
+
+            <div class="output-section">
+                <label>Result:</label>
+                <div id="output-container" class="output-container">
+                    <p id="output-text" class="placeholder">Your mirrored text will appear here...</p>
+                </div>
+                <button id="copy-btn" class="btn btn-copy">
+                    <span>📋 Copy Result</span>
+                </button>
+                <span id="copy-feedback" class="copy-feedback">Copied!</span>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with ✨ by MirrorText</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
